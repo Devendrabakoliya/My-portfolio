@@ -196,3 +196,31 @@ hoverElements.forEach(function(element) {
     });
 });
 
+/* PRO MOBILE NAVIGATION */
+
+const menuToggle = document.getElementById("menu-toggle");
+const navbarMenu = document.querySelector(".navbar ul");
+
+menuToggle.addEventListener("click", function() {
+
+    navbarMenu.classList.toggle("active");
+
+    const isOpen = navbarMenu.classList.contains("active");
+
+    menuToggle.innerHTML = isOpen ? "✕" : "☰";
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+navbarMenu.querySelectorAll("a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navbarMenu.classList.remove("active");
+
+        menuToggle.innerHTML = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
