@@ -7,7 +7,17 @@
     <title>Devendra | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body><!-- CUSTOM CURSOR -->
+<div class="custom-cursor"></div>
+<!-- CURSOR TRAIL -->
+<div class="cursor-trail"></div>
+<div id="scroll-progress"></div>
+
+<div class="loader" id="loader">
+    <h1>DEVENDRA.</h1>
+    <div class="loader-bar"></div>
+</div>
+
     <!-- Navigation Bar -->
     <header>
         <nav class="navbar">
@@ -28,6 +38,10 @@
     <section id="home" class="hero">
         <div class="hero-content">
             <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <div class="availability">
+    <span class="status-dot"></span>
+    Available for Opportunities
+</div>
 <h1>Hi, I'm Devendra</h1>
             <h2>I'm a <span id="typing-text"></span></h2>
 <p>
@@ -87,45 +101,66 @@
 <section id="projects" class="section reveal">
     <h2>My Projects</h2>
     <p class="skills-intro">Some projects I have created</p>
-
     <div class="projects-container">
-
         <div class="project-card">
             <h3>My First Portfolio</h3>
             <p>A personal portfolio website made using HTML, CSS and JavaScript.</p>
-
             <span class="project-tag">HTML</span>
             <span class="project-tag">CSS</span>
             <span class="project-tag">JavaScript</span>
-
             <div class="project-buttons">
                 <a href="#home" class="btn">Live Demo</a>
                 <a href="https://github.com/" target="_blank" class="btn github-btn">GitHub</a>
             </div>
         </div>
-
         <div class="project-card">
             <h3>Coming Soon</h3>
             <p>My next amazing project will be displayed here.</p>
             <span class="project-tag">Coming Soon</span>
         </div>
-
     </div>
 </section>
 
-   
-    <!-- Contact Section -->
-    <section id="contact" class="section reveal">
-        <h2>Contact Me</h2>
-        <p>You can connect with me here.</p>
-        <a href="mailto:devendrakumarbokoliya@gmail.com" class="btn">
+<!-- CONTACT SECTION -->
+<section id="contact" class="section reveal">
+
+    <h2>Contact Me</h2>
+    <p>You can connect with me here.</p>
+
+    <div class="social-links">
+
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=devendrakumarbokoliya@gmail.com"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
             Send Email
         </a>
-    </section>
+
+        <a href="https://www.instagram.com/devxverma1/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn instagram-btn">
+            Instagram
+        </a>
+
+        <a href="https://github.com/devendrabakoliya"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn github-btn">
+            GitHub Profile
+        </a>
+
+    </div>
+
+</section>
+
     <!-- Footer -->
     <footer>
         <p>© 2026 Devendra. All Rights Reserved.</p>
     </footer>
+<!-- BACK TO TOP BUTTON -->
+<button id="back-to-top">↑</button>
+
 <script src="script.js"></script>
 </body>
 </html>
